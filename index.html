@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Placement Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Placement Tracker</h1>
+        <p style="text-align:center; color:white;">
+          Track and manage your placement journey efficiently
+        </p>
+
+        <div class="card">
+            <h2>Add Company</h2>
+            <form id="companyForm">
+                <input type="text" id="companyName" placeholder="Company Name" required>
+                <input type="text" id="role" placeholder="Role" required>
+                <input type="number" id="package" placeholder="Package (LPA)" required>
+                <input type="date" id="date" required>
+
+                <select id="status">
+                    <option value="Applied">Applied</option>
+                    <option value="Interview">Interview</option>
+                    <option value="Selected">Selected</option>
+                    <option value="Rejected">Rejected</option>
+                </select>
+
+                <button type="submit">Add Company</button>
+            </form>
+        </div>
+
+        <div class="dashboard">
+            <div class="box">Total: <span id="total">0</span></div>
+            <div class="box">Selected: <span id="selected">0</span></div>
+            <div class="box">Rejected: <span id="rejected">0</span></div>
+        </div>
+
+        <div class="card">
+            <h2>Company List</h2>
+            <div class="controls">
+              <input type="text" id="searchInput" placeholder="Search by company name">
+
+              <select id="filterStatus">
+                    <option value="All">All Status</option>
+                    <option value="Applied">Applied</option>
+                    <option value="Interview">Interview</option>
+                    <option value="Selected">Selected</option>
+                    <option value="Rejected">Rejected</option>
+              </select>
+
+              <select id="sortPackage">
+                   <option value="default">Sort by Package</option>
+                   <option value="lowHigh">Low to High</option>
+                   <option value="highLow">High to Low</option>
+              </select>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Company</th>
+                        <th>Role</th>
+                        <th>Package</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="companyTable">
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

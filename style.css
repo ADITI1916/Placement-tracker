@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(background.jpg);
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+
+}
+
+h1 {
+    text-align:center;
+    color:rgb(1, 1, 12);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 45px;
+
+}
+
+h2{
+    color: rgb(1, 1, 12);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 30px;
+}
+
+.card {
+    background-color: rgba(128, 128, 128, 0.3); 
+    box-shadow: 0 4px 8px rgba(59, 52, 96, 0.1);
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input, select, button {
+    padding: 8px;
+    
+}
+
+button:hover{
+    background-color: #5e5959;
+}
+
+button {
+    cursor: pointer;
+    background-color: #373546;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.dashboard {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.box {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    width: 30%;
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+    margin:1.5px;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+table {
+    background:white;
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    margin:1px;
+}
+
+th, td {
+    border: 1px solid #575353;
+    padding: 8px;
+    text-align: center;
+}
