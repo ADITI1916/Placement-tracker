@@ -1,6 +1,6 @@
-# Placement Tracker Web App
+# Placement Tracker 
 
-A clean and structured Placement Tracker Web Application built using HTML, CSS, and JavaScript.
+A clean and structured Placement Tracker Website built using HTML, CSS, and JavaScript.
 
 This project helps students track their placement applications, interview status, and results in an organized way.
 
@@ -33,3 +33,4 @@ It demonstrates:
 - Array Methods (filter, sort, map)
 - Local Storage usage
 - Clean project structuring
+
